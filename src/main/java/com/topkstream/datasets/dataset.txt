@@ -1,4 +1,4 @@
-+1010012400 Kenichi Asai Satoshi Matsuoka Akinori Yonezawa Duplication and Partial Evaluation For a Better Understanding of Reflective Languages.
+1010012400 Kenichi Asai Satoshi Matsuoka Akinori Yonezawa Duplication and Partial Evaluation For a Better Understanding of Reflective Languages.
 1010012400 Kei Davis PERs from Projections for Binding-Time Analysis.
 1010012400 Jacques Malenfant Christophe Dony Pierre Cointe A Semantics of Introspection in a Reflective Prototype-Based Language.
 1010012400 Olivier Danvy Mayer Goldberg Partial Evaluation of the Euclidian Algorithm.
